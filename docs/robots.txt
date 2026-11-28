@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/polishing-wtlmya-marble-tiles-hafar-albatin/sitemap.xml
